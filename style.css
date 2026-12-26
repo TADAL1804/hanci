@@ -1,0 +1,411 @@
+body {
+    margin: 0;
+    background: #f5f7f8;
+    color: #222;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+}
+
+a {
+    color: #1f6f8b;
+}
+
+a:hover {
+    color: #134658;
+}
+
+h1 {
+    font-size: 26px;
+    margin: 0 0 6px;
+}
+
+h3 {
+    font-size: 17px;
+    color: #1f6f8b;
+    margin: 22px 0 8px;
+}
+
+.kutu {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.ust {
+    background: #1f6f8b;
+}
+
+.ust-ic {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.logo {
+    color: #fff;
+    font-size: 26px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo:hover {
+    color: #fff;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    padding: 7px 12px;
+}
+
+.menu a.beyaz {
+    background: #fff;
+    color: #1f6f8b;
+    border-radius: 3px;
+}
+
+.arama {
+    background: #d7e8ee;
+    border-bottom: 1px solid #b7d1da;
+}
+
+.arama form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+}
+
+.arama input {
+    flex: 1 1 140px;
+}
+
+.arama input[name=sehir] {
+    flex: 2 1 220px;
+}
+
+input, select, textarea {
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    font: inherit;
+    box-sizing: border-box;
+}
+
+textarea {
+    width: 100%;
+}
+
+.btn {
+    display: inline-block;
+    padding: 9px 20px;
+    background: #c2410c;
+    color: #fff;
+    border: 0;
+    border-radius: 3px;
+    font: inherit;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #9a3412;
+    color: #fff;
+}
+
+.btn-mavi {
+    background: #1f6f8b;
+}
+
+.btn-mavi:hover {
+    background: #134658;
+}
+
+.btn-gri {
+    background: #fff;
+    color: #333;
+    border: 1px solid #999;
+    font-weight: normal;
+}
+
+.btn-gri:hover {
+    background: #eee;
+    color: #333;
+}
+
+.btn-kucuk {
+    padding: 5px 12px;
+    font-size: 14px;
+}
+
+.kategoriler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 18px;
+}
+
+.kategoriler a {
+    padding: 6px 12px;
+    background: #fff;
+    border: 1px solid #bbb;
+    text-decoration: none;
+    border-radius: 3px;
+}
+
+.kategoriler a.secili {
+    background: #1f6f8b;
+    border-color: #1f6f8b;
+    color: #fff;
+}
+
+.ilan {
+    display: flex;
+    flex-wrap: wrap;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    margin-bottom: 12px;
+}
+
+.ilan img {
+    width: 180px;
+    height: 120px;
+    object-fit: cover;
+    background: #cfd8dc;
+}
+
+.ilan .orta {
+    flex: 1 1 260px;
+    padding: 12px 16px;
+}
+
+.ilan .baslik {
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.ilan .sag {
+    flex: 0 0 170px;
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: space-between;
+    border-left: 1px solid #eee;
+    text-align: right;
+}
+
+.gri {
+    color: #555;
+}
+
+.kucuk {
+    font-size: 13px;
+}
+
+.fiyat {
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.sayfalar {
+    margin-top: 16px;
+}
+
+.sayfalar a, .sayfalar b {
+    padding: 4px 9px;
+}
+
+.resimler {
+    display: flex;
+    gap: 8px;
+    margin: 12px 0 18px;
+}
+
+.resimler img {
+    flex: 1;
+    min-width: 0;
+    height: 240px;
+    object-fit: cover;
+    background: #cfd8dc;
+    border-radius: 3px;
+}
+
+.resimler img:first-child {
+    flex: 2;
+}
+
+.iki-kolon {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-start;
+}
+
+.iki-kolon .sol {
+    flex: 999 1 520px;
+    min-width: 0;
+}
+
+.rez-kutu {
+    flex: 1 1 260px;
+    background: #fff;
+    border: 2px solid #1f6f8b;
+    border-radius: 3px;
+    padding: 16px;
+}
+
+.rez-kutu label, .form label {
+    display: block;
+    font-weight: bold;
+    margin: 10px 0 4px;
+}
+
+.rez-kutu input, .rez-kutu select {
+    width: 100%;
+}
+
+.rez-kutu .btn {
+    width: 100%;
+    margin-top: 14px;
+}
+
+.rez-kutu p {
+    margin: 4px 0;
+}
+
+.yorum {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.yildiz {
+    color: #c2410c;
+}
+
+.panel {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.form {
+    max-width: 420px;
+    margin: 30px auto;
+}
+
+.form input, .form select {
+    width: 100%;
+}
+
+.form .btn {
+    margin-top: 16px;
+}
+
+.hata {
+    background: #fde2e2;
+    border: 1px solid #e8a0a0;
+    color: #8a1c1c;
+    padding: 10px 12px;
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+
+.basari {
+    background: #def5e3;
+    border: 1px solid #94cfa1;
+    color: #1d5e2b;
+    padding: 10px 12px;
+    border-radius: 3px;
+    margin-bottom: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #d7e8ee;
+}
+
+.tablo {
+    overflow-x: auto;
+    margin-bottom: 20px;
+}
+
+.secenekler {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+}
+
+.secenekler label {
+    font-weight: normal;
+    margin: 0;
+}
+
+.secenekler input {
+    width: auto;
+}
+
+.satir {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.satir > div {
+    flex: 1 1 120px;
+}
+
+@media (max-width: 600px) {
+    .ilan img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .ilan .sag {
+        flex: 1 1 100%;
+        flex-direction: row;
+        align-items: center;
+        border-left: 0;
+        border-top: 1px solid #eee;
+    }
+
+    .resimler img:not(:first-child) {
+        display: none;
+    }
+
+    .resimler img:first-child {
+        height: 220px;
+    }
+}
